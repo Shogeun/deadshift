@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dxdhomggc733a"]
+
+[ext_resource type="Script" uid="uid://bwrm5c8xjaxrd" path="res://scripts/main.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://bwuj8eujfjhah" path="res://assets/carnival_table.png" id="2"]
+
+[ext_resource type="Script" path="res://scripts/shuffle_hands.gd" id="3"]
+
+[node name="CupExperiment" type="Node2D" unique_id=1871335113]
+script = ExtResource("1")
+
+[node name="CarnivalTable" type="Sprite2D" parent="." unique_id=744215980]
+z_index = -1
+position = Vector2(69, 256)
+scale = Vector2(0.48, 0.52)
+texture = ExtResource("2")
+centered = false
+
+[node name="ShuffleHands" type="Node2D" parent="."]
+script = ExtResource("3")
